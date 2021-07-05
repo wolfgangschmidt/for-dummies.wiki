@@ -6,15 +6,15 @@
 
 **Debain**
 ```
-**install**:
+- install:
 sudo pip3 install virtualenv
 sudo apt-get install python3-venv
 
-**create**:
+- create:
     - p3 = python3 -m venv name / virtualenv -p /usr/bin/python3
     - p2 = virtualenv -p /usr/bin/python2.7 name
 
-**activate**: 
+- activate: 
     - source env_name/bin/activate
 ```
 
